@@ -1,0 +1,8 @@
+{'id': 1, 'text': 'цаііаікеук', 'done': True, 'created_at': '2026-05-11 10:54', 'deadline': None, 'completed_at': '2026-05-17 23:53'}
+{'id': 1, 'text': 'авлллвлв', 'done': True, 'created_at': '2026-05-18 10:06', 'deadline': None, 'completed_at': '2026-05-18 10:06'}
+{'id': 1, 'text': 'Випити каву', 'done': True, 'created_at': '2026-05-18 10:21', 'deadline': None, 'completed_at': '2026-05-18 10:33'}
+{'id': 1, 'text': 'прибрати', 'done': True, 'created_at': '2026-05-18 10:38', 'deadline': None, 'completed_at': '2026-05-18 10:38'}
+{'id': 1, 'text': '[11-05-2026 10:44] hjhhjhhjhk', 'done': True, 'created_at': '2026-05-24 15:29', 'deadline': None, 'completed_at': '2026-05-24 15:34'}
+{'id': 1, 'text': 'Випита каву', 'done': True, 'created_at': '2026-05-24 15:34', 'deadline': None, 'completed_at': '2026-05-24 15:35'}
+{'text': '[24-05-2026 15:39] привітати з днем народження', 'done': True, 'deadline': None, 'completed_at': '2026-05-24 15:39'}
+{'id': 1, 'text': '[11-05-2026 10:44] hjhhjhhjhk', 'done': True, 'created_at': '2026-05-24 15:42', 'deadline': None, 'completed_at': '2026-05-24 15:42'}
